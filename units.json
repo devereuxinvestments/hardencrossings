@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:22:23.909Z",
+  "generatedAt": "2026-12-12T15:23:36.764Z",
   "source": "https://pm.cprealty.co/rentals?q=Harden",
   "count": 3,
   "minRent": 1095,
@@ -21,9 +21,9 @@
       "applyUrl": "https://cptriangle.managebuilding.com/Resident/rental-application/new?listingId=96640",
       "videoUrl": null,
       "group": 477058,
-      "hero": 1526462,
+      "hero": 1538926,
       "photos": [
-        1526462
+        1538926
       ]
     },
     {
@@ -42,9 +42,9 @@
       "applyUrl": "https://cptriangle.managebuilding.com/Resident/rental-application/new?listingId=96639",
       "videoUrl": null,
       "group": 477067,
-      "hero": 1526454,
+      "hero": 1538925,
       "photos": [
-        1526454
+        1538925
       ]
     },
     {
@@ -63,16 +63,16 @@
       "applyUrl": "https://cptriangle.managebuilding.com/Resident/rental-application/new?listingId=95258",
       "videoUrl": "https://bbemaildelivery.com/bbext/?p=vidEmbed&id=982C1520-39FF-4F03-AEDD-C4AEAA115098&ar=1&ignore_poster=1&noCookies=1",
       "group": 477071,
-      "hero": 1487846,
+      "hero": 1538927,
       "photos": [
-        1487846
+        1538927
       ]
     }
   ],
   "gallery": {
     "group": 477058,
     "photos": [
-      1526462
+      1538926
     ]
   }
 }
